@@ -6,5 +6,5 @@
 <p align="center">
   <a href="https://smithpatel.com"><b>smithpatel.com ↗</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/smith-patel-778004233"><b>LinkedIn ↗</b></a> &nbsp;·&nbsp;
-  <a href="mailto:smith04@my.yorku.ca"><b>Email ↗</b></a>
+  <a href="mailto:contact@smithpatel.com"><b>Email ↗</b></a>
 </p>
