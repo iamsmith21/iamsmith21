@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Smith Patel. Full-stack developer, Toronto, Canada. Data, API, UI. I build web applications end to end. Always learning something new.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fly-dark.svg">
+  <img src="assets/fly-light.svg" width="100%" alt="Smith Patel. Full-stack developer, Toronto, Canada. Data, API, UI. I build web applications end to end. Always learning something new.">
 </picture>
 
 <p align="center">
