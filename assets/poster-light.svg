@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Smith Patel</title>
+<desc id="d">A poster: Smith Patel, full-stack developer, Toronto, Canada. From database to UI. Selected work: Trackr, Milo, StreamHub, Coach.AI, SparkPath, LUEV. TypeScript, React, Node, Python, Java.</desc>
+<style>
+.m{animation:m 22s linear infinite}@keyframes m{to{transform:translateX(-960px)}}
+.a{animation:a 2.6s ease-in-out infinite}@keyframes a{50%{transform:translate(7px,-7px)}}
+.c{transform-box:fill-box;transform-origin:center;animation:c 7s ease-in-out infinite}@keyframes c{50%{transform:scale(1.035)}}
+@media (prefers-reduced-motion:reduce){.m,.a,.c{animation:none}}
+</style>
+<rect width="1200" height="640" fill="#f2efe8"/>
+<circle class="c" cx="985" cy="248" r="145" fill="#e10600"/>
+<rect x="60" y="56" width="1080" height="6" fill="#111111"/>
+<g font-size="17" font-weight="700" letter-spacing="2" fill="#111111"><text x="60" y="98">FULL-STACK DEVELOPER</text><text x="600" y="98" text-anchor="middle">TORONTO, CANADA</text></g>
+<text x="1140" y="98" text-anchor="end" font-size="17" font-weight="700" letter-spacing="2" fill="#111111">EST. 2021</text>
+<text x="56" y="270" font-size="200" font-weight="900" fill="#111111" textLength="580" lengthAdjust="spacingAndGlyphs">SMITH</text>
+<text x="56" y="430" font-size="200" font-weight="900" fill="#111111" textLength="580" lengthAdjust="spacingAndGlyphs">PATEL</text>
+<g font-size="30" font-weight="800" fill="#f2efe8"><text x="905" y="226">from</text><text x="905" y="262">database</text><text x="905" y="298">to UI</text></g>
+<path class="a" d="M997,296 L1019,274 M1003,274 H1019 V290" fill="none" stroke="#f2efe8" stroke-width="3.5"/>
+<text x="60" y="494" font-size="25" font-weight="700" fill="#111111">I build web applications end to end.</text>
+<text x="60" y="528" font-size="25" font-weight="700" fill="#e10600">Always learning something new.</text>
+<rect x="730" y="408" width="410" height="3" fill="#111111"/><text x="730" y="452" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">01  </tspan>Trackr</text><text x="955" y="452" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">02  </tspan>Milo</text><text x="730" y="496" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">03  </tspan>StreamHub</text><text x="955" y="496" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">04  </tspan>Coach.AI</text><text x="730" y="540" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">05  </tspan>SparkPath</text><text x="955" y="540" font-size="24" font-weight="700" fill="#111111"><tspan fill="#e10600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">06  </tspan>LUEV</text>
+<rect x="0" y="572" width="1200" height="68" fill="#111111"/>
+<g class="m"><text x="30" y="617" font-size="29" font-weight="800" fill="#f2efe8" xml:space="preserve" textLength="960">TYPESCRIPT  ●  REACT  ●  NODE  ●  PYTHON  ●  JAVA  ●  </text><text x="990" y="617" font-size="29" font-weight="800" fill="#f2efe8" xml:space="preserve" textLength="960">TYPESCRIPT  ●  REACT  ●  NODE  ●  PYTHON  ●  JAVA  ●  </text><text x="1950" y="617" font-size="29" font-weight="800" fill="#f2efe8" xml:space="preserve" textLength="960">TYPESCRIPT  ●  REACT  ●  NODE  ●  PYTHON  ●  JAVA  ●  </text></g>
+</svg>
